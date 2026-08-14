@@ -1,9 +1,14 @@
 # Love Live Now
 
-Quieter Sausage Therapy live model for Emily Blue Richards.
+Quieter Sausage Therapy shop. Apply the rest-and-sell model to:
 
-- Rest is the default. Ten streams stay on the shelf.
-- Real account figures from Vercel, GitHub, and X.
-- Self-promo card. No fake $50k days.
+- Digital files
+- Sessions
+- Merch
+- Courses
+- Templates
+- Vouchers
+- Services
+- Anything you list yourself
 
-Live: https://love-live-now-sausagetherapy.vercel.app
+Live: https://love-live-now.vercel.app
